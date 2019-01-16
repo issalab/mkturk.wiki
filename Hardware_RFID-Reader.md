@@ -293,13 +293,13 @@ void resetReader(){
 ## DIY Breakout Board
 Although you can use the off-the-shelf SparkFun Breakout board like above, we decided to manufacture our own Breakout board for the sake of a modular design. 
 
-** EAGLE BOARD **
+**EAGLE BOARD**
 ![]()
 
-** OSHPARK TOP **
+**OSHPARK TOP**
 ![]()
 
 The board includes a surface-mounted microUSB connector which effectively replaces soldering of wires, and an LED that lights up whenever a tag is read. 
 
-** COMPLETE ASSEMBLY **
+**COMPLETE ASSEMBLY**
 ![]() 
