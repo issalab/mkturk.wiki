@@ -288,7 +288,7 @@ void resetReader(){
 ```
 
 ## 3D enclosure 
-![]()
+![](RFID cover.stl)
 
 ## DIY Breakout Board
 Although you can use the off-the-shelf SparkFun Breakout board like above, we decided to manufacture our own Breakout board for the sake of a modular design. 
