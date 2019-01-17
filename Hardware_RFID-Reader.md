@@ -294,12 +294,12 @@ void resetReader(){
 Although you can use the off-the-shelf SparkFun Breakout board like above, we decided to manufacture our own Breakout board for the sake of a modular design. 
 
 **EAGLE BOARD**
-![]()
+![](RFID_Eagle.png)
 
 **OSHPARK TOP**
-![]()
+![](RFID_oshpark.png)
 
-The board includes a surface-mounted microUSB connector which effectively replaces soldering of wires, and an LED that lights up whenever a tag is read. 
+The board includes a surface-mounted microUSB connector which effectively eliminates the need for soldering wires, and an LED that lights up whenever a tag is read. 
 
 **COMPLETE ASSEMBLY**
-![]() 
+![](RFID_complete.jpg) 
