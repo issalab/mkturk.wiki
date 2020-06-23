@@ -3,6 +3,7 @@ So far, we have successfully run the objectome-style task on mkTurk (static stim
 
 ## Part 1. How to set up a 3D task (Scenefile logic)
 Any task that involves a 3D stimulus is a "scene", and the scene is rendered according to the relevant scenefile. A scenefile has 5 main components: CAMERAS, LIGHTS, OBJECTS, IMAGES, and durationMS. 
+
 '''javascript
 {
  "CAMERAS": {
