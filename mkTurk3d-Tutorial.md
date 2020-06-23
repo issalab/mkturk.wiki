@@ -76,8 +76,9 @@
  "durationMS": ""
 }
 ```
-  CAMERAS contains a default camera that is positioned at (x: 0,y: 0,z: 10) and looks at the origin (0,0,0). LIGHTS contains a light object in which you can parameterize its position (where the light comes from), intensity, and color. OBJECTS contains 3D meshes that will be rendered in the scene. A user must upload the appropriate 3D file in gltf format (extension .gltf or .glb) to the google cloud scenebag folder and add the path to the scenefile. 
-  CAMERAS, LIGHTS, and OBJECTS are the three basic elements that ThreeJS requires to render a scene. If you wish to render 2d images as well, for example putting a background to a 3D object, you can populate IMAGES as well with the path to the images. Finally, durationMS determines how long a scene will be rendered on the screen.   
+CAMERAS contains a default camera that is positioned at (x: 0,y: 0,z: 10) and looks at the origin (0,0,0). LIGHTS contains a light object in which you can parameterize its position (where the light comes from), intensity, and color. OBJECTS contains 3D meshes that will be rendered in the scene. A user must upload the appropriate 3D file in gltf format (extension .gltf or .glb) to the google cloud scenebag folder and add the path to the scenefile. 
+
+CAMERAS, LIGHTS, and OBJECTS are the three basic elements that ThreeJS requires to render a scene. If you wish to render 2d images as well, for example putting a background to a 3D object, you can populate IMAGES as well with the path to the images. Finally, durationMS determines how long a scene will be rendered on the screen.   
 
 ## Part 2. Animation 
 
