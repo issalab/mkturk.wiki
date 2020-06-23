@@ -1,8 +1,8 @@
 ## Background
-So far, we have successfully run the objectome-style task on mkTurk (static stimuli with background). With the Three.JS library added to mkTurk, you can now create tasks with animated 3d stimuli. This tutorial will provide a guide on how to set up and run such tasks, and save the stimuli in png files in your hard drive.  
+  So far, we have successfully run the objectome-style task on mkTurk (static stimuli with background). With the Three.JS library added to mkTurk, you can now create tasks with animated 3d stimuli. This tutorial will provide a guide on how to set up and run such tasks, and save the stimuli in png files in your hard drive.  
 
 ## Part 1. How to set up a 3D task (Scenefile logic)
-Any task that involves a 3D stimulus is a "scene", and the scene is rendered according to the relevant scenefile. A scenefile has 5 main components: CAMERAS, LIGHTS, OBJECTS, IMAGES, and durationMS. 
+  Any task that involves a 3D stimulus is a "scene", and the scene is rendered according to the relevant scenefile. A scenefile has 5 main components: CAMERAS, LIGHTS, OBJECTS, IMAGES, and durationMS. 
 
 ```javascript
 {
@@ -76,7 +76,8 @@ Any task that involves a 3D stimulus is a "scene", and the scene is rendered acc
  "durationMS": ""
 }
 ```
-CAMERAS contains a default camera that is positioned at (x: 0,y: 0,z: 10) and looks at the origin (0,0,0). LIGHTS contains a light object in which you can parameterize its position (where the light comes from), intensity, and color. OBJECTS contains 3D meshes that will be rendered in the scene. A user must upload the appropriate 3D file in gltf format (extension .gltf or .glb) to the google cloud scenebag folder and add the path to the scenefile. CAMERAS, LIGHTS, and OBJECTS are the three basic elements that ThreeJS requires to render a scene. If you wish to render 2d images as well, for example putting a background to a 3D object, you can populate IMAGES as well with the path to the images. Finally, durationMS determines how long a scene will be rendered on the screen.   
+  CAMERAS contains a default camera that is positioned at (x: 0,y: 0,z: 10) and looks at the origin (0,0,0). LIGHTS contains a light object in which you can parameterize its position (where the light comes from), intensity, and color. OBJECTS contains 3D meshes that will be rendered in the scene. A user must upload the appropriate 3D file in gltf format (extension .gltf or .glb) to the google cloud scenebag folder and add the path to the scenefile. 
+  CAMERAS, LIGHTS, and OBJECTS are the three basic elements that ThreeJS requires to render a scene. If you wish to render 2d images as well, for example putting a background to a 3D object, you can populate IMAGES as well with the path to the images. Finally, durationMS determines how long a scene will be rendered on the screen.   
 
 ## Part 2. Animation 
 
