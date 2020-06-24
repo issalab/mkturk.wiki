@@ -79,7 +79,7 @@ Please refer to _mkTurkfiles/scenebags/objectome3d/demo_ folder where you will f
 
 CAMERAS, LIGHTS, and OBJECTS are the three basic elements that ThreeJS requires to render a scene. If you wish to render 2d images as well, for example putting a background to a 3D object, you can populate **IMAGES** with the path to the imagebag and indices. Finally, **durationMS** determines how long in milliseconds a scene will be rendered on the screen.
 
-Any parameter in the above example that is in [] means that it can be vectorized, meaning that within a scene, it can take different values. You can think of the length of the vector as the number of unique trials and the parameter value changes per trial. For example,
+Any parameter in the above example that is in [ ] means that it can be vectorized, meaning that within a scene, it can take different values. You can think of the length of this vector as the number of unique trials and the parameter value changes per trial. For example,
 ```javascript
 ...
  "OBJECTS": {
@@ -145,7 +145,7 @@ Following is a list of parameters that can be animated. This list includes most 
 You can find the animation example scenefiles and the videos in _mkTurkfiles/scenebags/objectome3d/demo_ folder.  
 
 ## Part 3. Objectome-style Images
-Using the scenefile logic, you can replicate objectome-style task by providing vectors of object rotation, position, size, and background. I have created several different types of scenefiles in the demo folder. The scenefile name convention is Date_typeoftask_set_numImages_object.js, and typeoftask contains letters that represent parameters that are changing in a scene. 
+Using the scenefile logic, you can replicate objectome-style task by providing vectors of object rotation, position, size, and background. I have created several different types of scenefiles in the demo folder. The scenefile name convention is _Date_typeoftask_set_numImages_object.js_, and _typeoftask_ contains letters that represent parameters that are changing in a scene. 
 
 - v: object view (rotation)
 - p: object position
