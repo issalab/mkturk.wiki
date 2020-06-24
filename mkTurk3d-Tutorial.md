@@ -62,7 +62,7 @@ Please refer to _mkTurkfiles/scenebags/objectome3d/demo_ folder where you will f
     "roughness": 0.65,
     "reflectivity": 0.5,
     "opacity": [1],
-    "transparent": false
+    "transparent": true
    },
    "visible": [1],
    "morphTarget": []
