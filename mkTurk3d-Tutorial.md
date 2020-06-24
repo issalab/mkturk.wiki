@@ -148,33 +148,21 @@ Following is a list of parameters that can be animated. This list includes most 
 * images are not continuously animated (not linear interpolation). Instead, the code will transition between images (step function) at the interpolated timepoints.
 ** camera position and target cannot be animated because they are equivalent to changing lighting position, object position, rotation or their combinations
 
-If you wish to morph between meshes by changing morphTarget parameter, you must include the target mesh information in the scenefile OBJECTS. 
+*** If you wish to morph between meshes by changing morphTarget parameter, you must include the target mesh information in the scenefile OBJECTS. Also, for a morph animation, mkTurk assumes that the start of the animation is the first object mesh in OBJECTS (primary object) so the user can provide a single value as a target and the code will interpolate between the primary object mesh and the target mesh. 
 For example, 
 ```javascript
  "OBJECTS": {
   "elias": {
    "meshpath": "mkturkfiles/scenebags/objectome3d/face/eliasapplefacepotatoheadnormalhires.glb",
    "objectdoc": "HeadEliasApplefacepotatohead",
-   "sizeInches": [1],
-   "positionInches": {
-    "x": [0],
-    "y": [0],
-    "z": [0]
-   },
-   "rotationDegrees": {
-    "x": [0],
-    "y": [0],
-    "z": [0]
-   },
-   "material": {
-    "type": "MeshPhysicalMaterial",
-    "color": "#7F7F7F",
-    "metalness": 0.25,
-    "roughness": 0.65,
-    "reflectivity": 0.5,
-    "opacity": [1],
-    "transparent": false
-   },
+   ...
+   "visible": [1],
+   "morphTarget": [["neptune"]]
+  },
+  "neptune": {
+   "meshpath": "mkturkfiles/scenebags/objectome3d/face/neptuneapplefacepotatoheadnormalhires.glb",
+   "objectdoc": "HeadNeptuneApplefacepotatohead",
+   ...
    "visible": [1],
    "morphTarget": []
   }
@@ -185,9 +173,10 @@ For example,
  },
  "durationMS": []
 }
+```
 
 ## Part 3. Objectome-style Images
-mkTurk has two canvases: (1) a regular canvas where it renders 2d images and (2) a webgl canvas where it renders 3d objects. The 2d canvas is behind the 3d canvas which is transparent otherwise the objects in the scene, so you can put natural images as the background to your 3d stimuli.  you can replicate objectome-style task by providing vectors of object rotation, position, size, and background. I have created several different types of scenefiles in the demo folder. The scenefile name convention is _Date_typeofTask_set_numImages_object.js_, and _typeofTask_ contains letters that represent parameters that are changing in a scene. 
+mkTurk has two canvases: (1) a regular canvas where it renders 2d images and (2) a webgl canvas where it renders 3d objects. The 2d canvas is behind the 3d canvas which is transparent otherwise the objects in the scene, so you can put natural images as the background to your 3d stimuli. You can populate the IMAGES and this information will be used to render 2d images in the regular canvas. I have created several different types of scenefiles in the demo folder. The scenefile name convention is _Date_typeofTask_set_numImages_object.js_, and _typeofTask_ contains letters that represent parameters that are changing in a scene. 
 
 - v: object view (rotation)
 - p: object position
@@ -229,5 +218,6 @@ For this tutorial, I have created the following two-way tasks:
 ## Part 4. Saving out Images 
 If you wish to save out your stimuli, in your param file (e.g. Youno_param.txt), change the value of Agent to **SaveImages** and when you run the task, you will see a Save Images button. When you click this button, a folder with the name of your scenefile plus param file will be created in the same directory as the scenefile. 
 
-Since mkTurk renders 3d object and 2d image on separate canvases, you will see two image files per trial (or per frame if you are saving out an animation). You can recreate the stimuli using your custom code or you can download the _ImageOverlay_ code from the google drive _~/issalab/presentations/20200625_LabPracticum_mkturk3d_Jeon_Kell/_
+Since mkTurk renders 3d object and 2d image on separate canvases, you will see two image files per trial (or per frame if you are saving out an animation). (resolution of saved images )
+You can recreate the stimuli using your custom code or you can download the _ImageOverlay_ code from the google drive _~/issalab/presentations/20200625_LabPracticum_mkturk3d_Jeon_Kell/_
 (https://drive.google.com/drive/folders/1kqLlHrrNBvXdcRL2AkrTpA6A-rgYS8x3?usp=sharing). You can find all of the objectome-style images mentioned in Part 3 and more in the google drive as well. 
