@@ -164,16 +164,21 @@ For this tutorial, I have created the following two-way tasks:
 
 [2] subordinate level for elias v neptune (objectome-like variation)
 - VSP: no background + view/size/position
+
 <img src = "https://github.com/issalab/mkturk/blob/master/images/vsp_elias.png" width = "100">
 - VBSP: background + view/size/position
+
 <img src = "https://github.com/issalab/mkturk/blob/master/images/vbsp_elias.png" width = "100">
 
 [3] subordinate level for elias v neptune (add lighting)
 - VL: no background + view/lighting (*new)
+
 <img src="https://github.com/issalab/mkturk/blob/master/images/vl_elias.png" width= "100">
 - VSPL: no background + view/size/position/lighting
+
 <img src = "https://github.com/issalab/mkturk/blob/master/images/vspl_elias.png" width = "100">
 - VBSPL: background + view/size/position/lighting
+
 <img src = "https://github.com/issalab/mkturk/blob/master/images/vbspl_elias.png" width = "100">
 
 ## Part 4. Saving out Images 
