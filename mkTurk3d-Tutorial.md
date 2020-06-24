@@ -1,8 +1,10 @@
 ## Background
   So far, we have successfully run the objectome-style task on mkTurk (static stimuli with background). With the Three.JS library added to mkTurk, you can now create tasks with animated 3d stimuli. This tutorial will provide a guide on how to set up and run such tasks, and save the stimuli in png files in your hard drive.  
 
+Please refer to mkTurkfiles/scenebags/objectome3d/demo folder where you will find examples that will be used in this tutorial. You can navigate to this folder through mkfiles interface(https://mkturk.com/mkfiles/). 
+
 ## Part 1. How to set up a 3D task (Scenefile logic)
-  Any task that involves a 3D stimulus is a "scene", and the scene is rendered according to the relevant scenefile. A scenefile has 5 main components: CAMERAS, LIGHTS, OBJECTS, IMAGES, and durationMS. 
+  Any task that involves a 3D stimulus is a "scene", and the scene is rendered according to the relevant **scenefile**. A scenefile has 5 main components: CAMERAS, LIGHTS, OBJECTS, IMAGES, and durationMS. 
 
 ```javascript
 {
@@ -127,6 +129,7 @@ We have learned how to change the scene parameters "statically", but the true po
 Now, there is only 1 unique trial in which the size of the mesh "elias" changes from 1, 3, 5, to 1. mkTurk will interpolate the values the user gives.
 
 You can view the static images vs. animation below.
+
 ![](https://github.com/issalab/mkturk/blob/master/images/wiki_demo.gif)
 
 Following is a list of parameters that can be animated. This list includes most but not all the items in Part 1. 
@@ -139,8 +142,42 @@ Following is a list of parameters that can be animated. This list includes most 
 - object visibility
 - object morphTarget
 
+You can find the animation example scenefiles and the videos in mkTurkfiles/scenebags/objectome3d/demo folder.  
+
 ## Part 3. Objectome-style Images
-You can also create 
+Using the scenefile logic, you can replicate objectome-style task by providing vectors of object rotation, position, size, and background. I have created several different types of scenefiles in the demo folder. The scenefile name convention is Date_typeoftask_set_numImages_object.js, and typeoftask contains letters that represent parameters that are changing in a scene. 
+
+- v: object view (rotation)
+- p: object position
+- s: object size
+- l: lighting
+- b: background 
+
+For example, 20200617_Var6vbsp_test_im100_camel.js is a scene containing 100 images of the specific camel mesh with different views, background, size, and position. 
+
+For this tutorial, I have created the following two-way tasks:
+
+[1] basic-level progression for camel v wrench
+- VSP: no background + view/size/position
+- VBSP: background + view/size/position
+- VBSPL: background + view/size/position/lighting
+
+[2] subordinate level for elias v neptune (objectome-like variation)
+- VSP: no background + view/size/position
+![]()
+- VBSP: background + view/size/position
+![]()
+
+[3] subordinate level for elias v neptune (add lighting)
+- VL: no background + view/lighting (*new)
+![]()
+- VSPL: no background + view/size/position/lighting
+![]()
+- VBSPL: background + view/size/position/lighting
+![]()
+
+## Part 4. Saving out Images 
+If you wish to save out your stimuli, in your param file (e.g. Youno_param.txt), change the value of Agent to **SaveImages** and when you run the task, you will see a Save Images button. When you click this button, a folder with the name of your scenefile plus param file will be created in the same directory as the scenefile. Since mkTurk renders 3d object and 2d image on separate canvases, you will see two image files per trial (or per frame if you are saving out an animation). You can recreate the stimuli using your custom code or you can download the ImageOverlay code in the google drive.  
 
 ## References
 THREEJS (https://threejs.org/)
