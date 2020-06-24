@@ -126,7 +126,7 @@ We have learned how to change the scene parameters "statically", but the true po
 ```
 Now, there is only 1 unique trial in which the size of the mesh "elias" changes from 1, 3, 5, to 1. mkTurk will interpolate the values the user gives.
 
-![](https://github.com/issalab/blob/master/images/wiki_demo.gif)
+![](https://github.com/issalab/mkturk/blob/master/images/wiki_demo.gif)
 
 Following is a list of parameters that can be animated. This list includes most but not all the items in Part 1. 
 - lighting position (where the light comes from)
