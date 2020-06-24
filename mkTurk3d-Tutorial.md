@@ -145,8 +145,9 @@ Following is a list of parameters that can be animated. This list includes most 
 - object morphTarget
 - *images 
 
-* images are not continuously animated (not linear interpolation). Instead, the code will transition between images (step function) at the interpolated timepoints.
-** camera position and target cannot be animated because they are equivalent to changing lighting position, object position, rotation or their combinations
+*images are not continuously animated (not linear interpolation). Instead, the code will transition between images (step function) at the interpolated timepoints.
+
+**camera position and target cannot be animated because they are equivalent to changing lighting position, object position, rotation or their combinations
 
 *** If you wish to morph between meshes by changing morphTarget parameter, you must include the target mesh information in the scenefile OBJECTS. Also, for a morph animation, mkTurk assumes that the start of the animation is the first object mesh in OBJECTS (primary object) so the user can provide a single value as a target and the code will interpolate between the primary object mesh and the target mesh. 
 For example, 
