@@ -124,14 +124,18 @@ We have learned how to change the scene parameters "statically", but the true po
    },
 ...
 ```
-Now, there is only 1 unique trial in which the size of the mesh "elias" changes from 1, 3, 5, to 1. mkTurk will interpolate the values the user gives
-Following is a list of parameters that can be animated. This list includes most but not all the items in Part 1. 
-- LIGHTS.light00.position
-- LIGHTS.light00.intensity
+Now, there is only 1 unique trial in which the size of the mesh "elias" changes from 1, 3, 5, to 1. mkTurk will interpolate the values the user gives.
+![](https://raw.githubusercontent.com/dicarlolab/mkturk/master/images/wiki_demo.mov)
 
-- OBJECTS.elias.
-- OBJECTS.elias.morphTarget
-- All of these mkturkfiles/scenebags/objectome3d/demo folder
+Following is a list of parameters that can be animated. This list includes most but not all the items in Part 1. 
+- lighting position (where the light comes from)
+- lighting intensity
+- object size
+- object position
+- object rotation
+- object opacity
+- object visibility
+- object morphTarget
 
 ## Part 3. Objectome-style Images
 You can also create 
