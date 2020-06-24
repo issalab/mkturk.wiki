@@ -73,7 +73,7 @@
  "durationMS": []
 }
 ```
-CAMERAS contains a default camera that is positioned at (x: 0,y: 0,z: 10) and looks at the origin (0,0,0). LIGHTS contains a default directional light object in which you can parameterize its position (where the light comes from), intensity, and color. OBJECTS contains 3D meshes that will be rendered in the scene. A user must upload the appropriate 3D file in gltf format (extension .gltf or .glb) to the google cloud scenebag folder and add the path to the scenefile. 
+CAMERAS contains a default camera that is positioned at (x: 0,y: 0,z: 10) and looks at the origin (0,0,0). LIGHTS contains a default directional light object in which you can parameterize its position, intensity, and color. OBJECTS contains 3D meshes that will be rendered in the scene. A user must upload the appropriate 3D file in gltf format (extension .gltf or .glb) to the google cloud scenebag folder and add the path to the scenefile. 
 
 CAMERAS, LIGHTS, and OBJECTS are the three basic elements that ThreeJS requires to render a scene. If you wish to render 2d images as well, for example putting a background to a 3D object, you can populate IMAGES with the path to the imagebag and indices. Finally, durationMS determines how long in milliseconds a scene will be rendered on the screen.
 
@@ -92,7 +92,7 @@ Any parameter in the above example that is in [] means that it can be vectorized
    },
 ...
 ```
-In this case, the mesh "elias" can have size of 1, 2, 3, or 4 in a single trial. If a parameter is a one-length vector, mkTurk would automatically take its first element for all trials. 
+In this case, the mesh "elias" can have size of 1, 2, 3, or 4 in a single trial. If a parameter is a one-length vector, mkTurk automatically uses its first element for all trials. 
 
 Here is the list of scene parameters that can be manipulated:
 - camera position
@@ -119,3 +119,6 @@ Any scene parameter that can be animated takes the form of a nested vector. Foll
 
 ## Part 3. Objectome-style Images
 You can also create 
+
+## References
+THREEJS (https://threejs.org/)
