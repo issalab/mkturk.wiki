@@ -170,7 +170,7 @@ For this tutorial, I have created the following two-way tasks:
 
 [3] subordinate level for elias v neptune (add lighting)
 - VL: no background + view/lighting (*new)
-![](https://github.com/issalab/mkturk/blob/master/images/vl_elias.png)
+<img src="https://github.com/issalab/mkturk/blob/master/images/vl_elias.png" width= "48>
 - VSPL: no background + view/size/position/lighting
 ![](https://github.com/issalab/mkturk/blob/master/images/vspl_elias.png)
 - VBSPL: background + view/size/position/lighting
