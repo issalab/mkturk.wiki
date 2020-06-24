@@ -1,7 +1,7 @@
 ## Background
   So far, we have successfully run the objectome-style task on mkTurk (static stimuli with background). With the Three.JS library added to mkTurk, you can now create tasks with animated 3d stimuli. This tutorial will provide a guide on how to set up and run such tasks, and save the stimuli in png files in your hard drive.  
 
-Please refer to mkTurkfiles/scenebags/objectome3d/demo folder where you will find examples that will be used in this tutorial. You can navigate to this folder through mkfiles interface(https://mkturk.com/mkfiles/). 
+Please refer to _mkTurkfiles/scenebags/objectome3d/demo_ folder where you will find examples that will be used in this tutorial. You can navigate to this folder through mkfiles interface(https://mkturk.com/mkfiles/). 
 
 ## Part 1. How to set up a 3D task (Scenefile logic)
   Any task that involves a 3D stimulus is a "scene", and the scene is rendered according to the relevant **scenefile**. A scenefile has 5 main components: **CAMERAS**, **LIGHTS**, **OBJECTS**, **IMAGES**, and **durationMS**. 
