@@ -133,7 +133,8 @@ You can view the static images vs. animation below.
 
 ![](https://github.com/issalab/mkturk/blob/master/images/wiki_demo.gif)
 
-Following is a list of parameters that can be animated. This list includes most but not all the items in Part 1. 
+Following is a list of parameters that can be animated. This list includes most but not all the items in Part 1. I have noted the corresponding scenefiles to the movies shown here. You can find the scenefiles in the _mkTurkfiles/scenebags/objectome3d/demo_ folder.
+
 - lighting position (where the light comes from)
 - lighting intensity
 - object size
@@ -142,6 +143,10 @@ Following is a list of parameters that can be animated. This list includes most 
 - object opacity
 - object visibility
 - object morphTarget
+- *images 
+
+* images are not continuously animated (not linear interpolation). Instead, the code will transition between images (step function) at the interpolated timepoints.
+** camera position and target cannot be animated because they are equivalent to changing lighting position, object position, rotation or their combinations
 
 If you wish to morph between meshes by changing morphTarget parameter, you must include the target mesh information in the scenefile OBJECTS. 
 For example, 
@@ -181,10 +186,8 @@ For example,
  "durationMS": []
 }
 
-You can find the animation example scenefiles and the videos in _mkTurkfiles/scenebags/objectome3d/demo_ folder.  
-
 ## Part 3. Objectome-style Images
-Using the scenefile logic, you can replicate objectome-style task by providing vectors of object rotation, position, size, and background. I have created several different types of scenefiles in the demo folder. The scenefile name convention is _Date_typeofTask_set_numImages_object.js_, and _typeofTask_ contains letters that represent parameters that are changing in a scene. 
+mkTurk has two canvases: (1) a regular canvas where it renders 2d images and (2) a webgl canvas where it renders 3d objects. The 2d canvas is behind the 3d canvas which is transparent otherwise the objects in the scene, so you can put natural images as the background to your 3d stimuli.  you can replicate objectome-style task by providing vectors of object rotation, position, size, and background. I have created several different types of scenefiles in the demo folder. The scenefile name convention is _Date_typeofTask_set_numImages_object.js_, and _typeofTask_ contains letters that represent parameters that are changing in a scene. 
 
 - v: object view (rotation)
 - p: object position
