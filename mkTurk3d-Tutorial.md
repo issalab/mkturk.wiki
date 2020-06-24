@@ -164,17 +164,17 @@ For this tutorial, I have created the following two-way tasks:
 
 [2] subordinate level for elias v neptune (objectome-like variation)
 - VSP: no background + view/size/position
-![](https://github.com/issalab/mkturk/blob/master/images/vsp_elias.png)
+<img src = "https://github.com/issalab/mkturk/blob/master/images/vsp_elias.png" width = "100">
 - VBSP: background + view/size/position
-![](https://github.com/issalab/mkturk/blob/master/images/vbsp_elias.png)
+<img src = "https://github.com/issalab/mkturk/blob/master/images/vbsp_elias.png" width = "100">
 
 [3] subordinate level for elias v neptune (add lighting)
 - VL: no background + view/lighting (*new)
-<img src="https://github.com/issalab/mkturk/blob/master/images/vl_elias.png" width= "48">
+<img src="https://github.com/issalab/mkturk/blob/master/images/vl_elias.png" width= "100">
 - VSPL: no background + view/size/position/lighting
-![](https://github.com/issalab/mkturk/blob/master/images/vspl_elias.png)
+<img src = "https://github.com/issalab/mkturk/blob/master/images/vspl_elias.png" width = "100">
 - VBSPL: background + view/size/position/lighting
-![](https://github.com/issalab/mkturk/blob/master/images/vbspl_elias.png)
+<img src = "https://github.com/issalab/mkturk/blob/master/images/vbspl_elias.png" width = "100">
 
 ## Part 4. Saving out Images 
 If you wish to save out your stimuli, in your param file (e.g. Youno_param.txt), change the value of Agent to **SaveImages** and when you run the task, you will see a Save Images button. When you click this button, a folder with the name of your scenefile plus param file will be created in the same directory as the scenefile. Since mkTurk renders 3d object and 2d image on separate canvases, you will see two image files per trial (or per frame if you are saving out an animation). You can recreate the stimuli using your custom code or you can download the ImageOverlay code in the google drive.  
