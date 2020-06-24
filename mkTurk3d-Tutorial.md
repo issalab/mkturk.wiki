@@ -166,6 +166,7 @@ For this tutorial, I have created the following two-way tasks:
 - VSP: no background + view/size/position
 
 <img src = "https://github.com/issalab/mkturk/blob/master/images/vsp_elias.png" width = "100">
+
 - VBSP: background + view/size/position
 
 <img src = "https://github.com/issalab/mkturk/blob/master/images/vbsp_elias.png" width = "100">
@@ -174,9 +175,11 @@ For this tutorial, I have created the following two-way tasks:
 - VL: no background + view/lighting (*new)
 
 <img src="https://github.com/issalab/mkturk/blob/master/images/vl_elias.png" width= "100">
+
 - VSPL: no background + view/size/position/lighting
 
 <img src = "https://github.com/issalab/mkturk/blob/master/images/vspl_elias.png" width = "100">
+
 - VBSPL: background + view/size/position/lighting
 
 <img src = "https://github.com/issalab/mkturk/blob/master/images/vbspl_elias.png" width = "100">
