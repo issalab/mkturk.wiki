@@ -94,7 +94,6 @@ Any parameter in the above example that is in [] means that it can be vectorized
 ```
 In this case, the mesh "elias" can have size of 1, 3, or 5 in a single trial. If a parameter is a one-length vector, mkTurk automatically uses its first element for all trials. 
 
-
 Here is the list of scene parameters that can be manipulated:
 - camera position
 - camera target (where the camera looks at)
@@ -110,7 +109,23 @@ Here is the list of scene parameters that can be manipulated:
 - duration of a trial
 
 ## Part 2. Animation 
-I have shown how the scene parameters that can be manipulated across trials. Any scene parameter that can be animated takes the form of a nested vector. Following is a list of parameters that can be animated. This list includes most but not all the items in Part 1. 
+We have learned how to change the scene parameters "statically", but the true power of the Three.JS lies at the ability to create a 3D animation within a trial. Any scene parameter that can be animated takes the form of a nested vector. For example,
+```javascript
+...
+ "OBJECTS": {
+  "elias": {
+   "meshpath": "mkturkfiles/scenebags/objectome3d/face/eliasapplefacepotatoheadnormalhires.glb",
+   "objectdoc": "HeadEliasApplefacepotatohead",
+   "sizeInches": [[1,3,5,1]],
+   "positionInches": {
+    "x": [0],
+    "y": [0],
+    "z": [0]
+   },
+...
+```
+Now, there is only 1 unique trial in which the size of the mesh "elias" changes from 1, 3, 5, to 1. mkTurk will interpolate the values the user gives
+Following is a list of parameters that can be animated. This list includes most but not all the items in Part 1. 
 - LIGHTS.light00.position
 - LIGHTS.light00.intensity
 
