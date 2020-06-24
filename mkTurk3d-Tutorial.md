@@ -22,9 +22,7 @@
     "y": [0],
     "z": [0]
    },
-   "visible": [
-    1
-   ]
+   "visible": [1]
   }
  },
  "LIGHTS": {
@@ -72,15 +70,51 @@
   "imagebag": "",
   "imageidx": []
  },
- "durationMS": ""
+ "durationMS": []
 }
 ```
-CAMERAS contains a default camera that is positioned at (x: 0,y: 0,z: 10) and looks at the origin (0,0,0). LIGHTS contains a light object in which you can parameterize its position (where the light comes from), intensity, and color. OBJECTS contains 3D meshes that will be rendered in the scene. A user must upload the appropriate 3D file in gltf format (extension .gltf or .glb) to the google cloud scenebag folder and add the path to the scenefile. 
+CAMERAS contains a default camera that is positioned at (x: 0,y: 0,z: 10) and looks at the origin (0,0,0). LIGHTS contains a default directional light object in which you can parameterize its position (where the light comes from), intensity, and color. OBJECTS contains 3D meshes that will be rendered in the scene. A user must upload the appropriate 3D file in gltf format (extension .gltf or .glb) to the google cloud scenebag folder and add the path to the scenefile. 
 
-CAMERAS, LIGHTS, and OBJECTS are the three basic elements that ThreeJS requires to render a scene. If you wish to render 2d images as well, for example putting a background to a 3D object, you can populate IMAGES as well with the path to the imagebag and indices. Finally, durationMS determines how long in milliseconds a scene will be rendered on the screen.   
+CAMERAS, LIGHTS, and OBJECTS are the three basic elements that ThreeJS requires to render a scene. If you wish to render 2d images as well, for example putting a background to a 3D object, you can populate IMAGES with the path to the imagebag and indices. Finally, durationMS determines how long in milliseconds a scene will be rendered on the screen.
+
+Any parameter in the above example that is in [] means that it can be vectorized, meaning that within a scene, it can take different values. You can think of the length of the vector as the number of unique trials and each parameter changes per trial. For example,
+```javascript
+...
+ "OBJECTS": {
+  "elias": {
+   "meshpath": "mkturkfiles/scenebags/objectome3d/face/eliasapplefacepotatoheadnormalhires.glb",
+   "objectdoc": "HeadEliasApplefacepotatohead",
+   "sizeInches": [1,2,3,4],
+   "positionInches": {
+    "x": [0],
+    "y": [0],
+    "z": [0]
+   },
+...
+```
+In this case, the mesh "elias" can have size of 1, 2, 3, or 4 in a single trial. If a parameter is a one-length vector, mkTurk would automatically take its first element for all trials. 
+
+Here is the list of scene parameters that can be manipulated:
+- camera position
+- camera target (where the camera looks at)
+- lighting position (where the light comes from)
+- lighting intensity
+- object size
+- object position
+- object rotation
+- object opacity
+- object visibility
+- object morphTarget
+- images
+- duration of a trial
 
 ## Part 2. Animation 
-Any scene parameter that can be animated takes the form of a nested vector. Following is a list of parameters that can be 
+Any scene parameter that can be animated takes the form of a nested vector. Following is a list of parameters that can be animated. 
+- LIGHTS.light00.position
+- LIGHTS.light00.intensity
+
+- OBJECTS.elias.
+- OBJECTS.elias.morphTarget
 - All of these mkturkfiles/scenebags/objectome3d/demo folder
 
 ## Part 3. Objectome-style Images
