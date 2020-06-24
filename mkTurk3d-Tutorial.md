@@ -147,9 +147,9 @@ Following is a list of parameters that can be animated. This list includes most 
 
 *images are not continuously animated (not linear interpolation). Instead, the code will transition between images (step function) at the interpolated timepoints.
 
-**camera position and target cannot be animated because they are equivalent to changing lighting position, object position, rotation or their combinations
+**camera position and target cannot be animated because they are equivalent to changing lighting position, object position, rotation or their combinations.
 
-*** If you wish to morph between meshes by changing morphTarget parameter, you must include the target mesh information in the scenefile OBJECTS. Also, for a morph animation, mkTurk assumes that the start of the animation is the first object mesh in OBJECTS (primary object) so the user can provide a single value as a target and the code will interpolate between the primary object mesh and the target mesh. 
+*** If you wish to morph between meshes by changing morphTarget parameter, you must include the target mesh information in the scenefile OBJECTS. Also, for a morph animation, mkTurk assumes that the start of the animation is the first object in OBJECTS (primary object) so the user can provide a single value as a target and the code will interpolate between the primary object mesh and the target mesh. 
 For example, 
 ```javascript
  "OBJECTS": {
@@ -171,10 +171,11 @@ For example,
  "IMAGES": {
   "imagebag": "",
   "imageidx": []
- },
- "durationMS": []
+ }
+ ...
 }
 ```
+The mesh "elias" will morph into "neptune". 
 
 ## Part 3. Objectome-style Images
 mkTurk has two canvases: (1) a regular canvas where it renders 2d images and (2) a webgl canvas where it renders 3d objects. The 2d canvas is behind the 3d canvas which is transparent otherwise the objects in the scene, so you can put natural images as the background to your 3d stimuli. You can populate the IMAGES and this information will be used to render 2d images in the regular canvas. I have created several different types of scenefiles in the demo folder. The scenefile name convention is _Date_typeofTask_set_numImages_object.js_, and _typeofTask_ contains letters that represent parameters that are changing in a scene. 
