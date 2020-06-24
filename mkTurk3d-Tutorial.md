@@ -133,30 +133,23 @@ You can view the static images vs. animation below.
 
 ![](https://github.com/issalab/mkturk/blob/master/images/wiki_demo.gif)
 
-Following is a list of parameters that can be animated. This list includes most but not all the items in Part 1. I have noted the corresponding scenefiles to the movies shown here. You can find the scenefiles in the _mkTurkfiles/scenebags/objectome3d/demo_ folder.
+Following is a list of parameters that can be animated. This list includes most but not all the items in Part 1. 
 
 - lighting position (where the light comes from)
-
-![](https://github.com/issalab/mkturk/blob/master/images/animation_lightingpos.gif)
-
 - lighting intensity
 - object size
 - object position
-
-![](https://github.com/issalab/mkturk/blob/master/images/animation_objposition.gif)
-
 - object rotation
-
-![](https://github.com/issalab/mkturk/blob/master/images/animation_objrotation.gif)
-
 - object opacity
-
-![](https://github.com/issalab/mkturk/blob/master/images/animation_objtransparency.gif)
-
 - object visibility
-- object morphTarget
+- ***object morphTarget
+- **images 
 
-If you wish to morph between meshes using morphTarget parameter, you must include the target mesh information in the scenefile OBJECTS. Also, for a morph animation, mkTurk assumes that the start of the animation is the first object in OBJECTS (primary object) so the user can provide a single value as a target and the code will interpolate between the primary object mesh and the target mesh. 
+*camera position and target cannot be animated because they are equivalent to changing lighting position, object position, rotation or their combinations.
+
+**images are not continuously animated (not linear interpolation). Instead, the code will transition between images (step function) at the interpolated timepoints.
+
+***If you wish to morph between meshes using morphTarget parameter, you must include the target mesh information in the scenefile OBJECTS. Also, for a morph animation, mkTurk assumes that the start of the animation is the first object in OBJECTS (primary object) so the user can provide a single value as a target and the code will interpolate between the primary object mesh and the target mesh. 
 For example, 
 ```javascript
  "OBJECTS": {
@@ -184,15 +177,18 @@ For example,
 ```
 The mesh "elias" will morph into "neptune". 
 
+Here are some demos. I have noted the corresponding scenefiles to the movies shown here. You can find the scenefiles in the _mkTurkfiles/scenebags/objectome3d/demo_ folder.
+![](https://github.com/issalab/mkturk/blob/master/images/animation_lightingpos.gif)_(20200617_animation_lighting_elias.js)_
+
+![](https://github.com/issalab/mkturk/blob/master/images/animation_objposition.gif)_(20200617_animation_position_elias.js)_
+
+![](https://github.com/issalab/mkturk/blob/master/images/animation_objrotation.gif)_(20200617_animation_rotation_elias.js)_
+
+![](https://github.com/issalab/mkturk/blob/master/images/animation_objtransparency.gif)_(20200617_animation_transparency_elias.js)_
+
 ![]()
 
-- images 
-
-images are not continuously animated (not linear interpolation). Instead, the code will transition between images (step function) at the interpolated timepoints.
-
-*camera position and target cannot be animated because they are equivalent to changing lighting position, object position, rotation or their combinations.
-
-
+You can also find the corresponding params files in the _mkTurkfiles/params/param_storage_ folder. You can change the Agent name and click _Make Active_ to inherit this param file to your own param file. 
 
 ## Part 3. Objectome-style Images
 mkTurk has two canvases: (1) a regular canvas where it renders 2d images and (2) a webgl canvas where it renders 3d objects. The 2d canvas is behind the 3d canvas which is transparent otherwise the objects in the scene, so you can put natural images as the background to your 3d stimuli. You can populate the IMAGES and this information will be used to render 2d images in the regular canvas. I have created several different types of scenefiles in the demo folder. The scenefile name convention is _Date_typeofTask_set_numImages_object.js_, and _typeofTask_ contains letters that represent parameters that are changing in a scene. 
