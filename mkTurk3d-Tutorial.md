@@ -187,10 +187,5 @@ For this tutorial, I have created the following two-way tasks:
 ## Part 4. Saving out Images 
 If you wish to save out your stimuli, in your param file (e.g. Youno_param.txt), change the value of Agent to **SaveImages** and when you run the task, you will see a Save Images button. When you click this button, a folder with the name of your scenefile plus param file will be created in the same directory as the scenefile. 
 
-Since mkTurk renders 3d object and 2d image on separate canvases, you will see two image files per trial (or per frame if you are saving out an animation). You can recreate the stimuli using your custom code or you can download the _ImageOverlay_ code in the google drive.  
-
-You can find all of the objectome-style images mentioned in Part 3 more in _~/issalab/presentations/20200625_LabPracticum_mkturk3d_Jeon_Kell/_
-(https://drive.google.com/drive/folders/1kqLlHrrNBvXdcRL2AkrTpA6A-rgYS8x3?usp=sharing)
-
-## References
-THREEJS (https://threejs.org/)
+Since mkTurk renders 3d object and 2d image on separate canvases, you will see two image files per trial (or per frame if you are saving out an animation). You can recreate the stimuli using your custom code or you can download the _ImageOverlay_ code from the google drive _~/issalab/presentations/20200625_LabPracticum_mkturk3d_Jeon_Kell/_
+(https://drive.google.com/drive/folders/1kqLlHrrNBvXdcRL2AkrTpA6A-rgYS8x3?usp=sharing). You can find all of the objectome-style images mentioned in Part 3 and more in the google drive as well. 
