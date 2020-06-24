@@ -4,7 +4,7 @@
 Please refer to mkTurkfiles/scenebags/objectome3d/demo folder where you will find examples that will be used in this tutorial. You can navigate to this folder through mkfiles interface(https://mkturk.com/mkfiles/). 
 
 ## Part 1. How to set up a 3D task (Scenefile logic)
-  Any task that involves a 3D stimulus is a "scene", and the scene is rendered according to the relevant **scenefile**. A scenefile has 5 main components: CAMERAS, LIGHTS, OBJECTS, IMAGES, and durationMS. 
+  Any task that involves a 3D stimulus is a "scene", and the scene is rendered according to the relevant **scenefile**. A scenefile has 5 main components: **CAMERAS**, **LIGHTS**, **OBJECTS**, **IMAGES**, and **durationMS**. 
 
 ```javascript
 {
@@ -75,9 +75,9 @@ Please refer to mkTurkfiles/scenebags/objectome3d/demo folder where you will fin
  "durationMS": []
 }
 ```
-CAMERAS contains a default camera that is positioned at (x: 0,y: 0,z: 10) and looks at the origin (0,0,0). LIGHTS contains a default directional light object in which you can parameterize its position, intensity, and color. OBJECTS contains 3D meshes that will be rendered in the scene. A user must upload the appropriate 3D file in gltf format (extension .gltf or .glb) to the google cloud scenebag folder and add the path to the scenefile. 
+**CAMERAS** contains a default camera that is positioned at (x: 0,y: 0,z: 10) and looks at the origin (0,0,0). **LIGHTS** contains a default directional light object in which you can parameterize its position, intensity, and color. **OBJECTS** contains 3D meshes that will be rendered in the scene. A user must upload the appropriate 3D file in gltf format (extension .gltf or .glb) to the google cloud scenebag folder and add the path to the scenefile. 
 
-CAMERAS, LIGHTS, and OBJECTS are the three basic elements that ThreeJS requires to render a scene. If you wish to render 2d images as well, for example putting a background to a 3D object, you can populate IMAGES with the path to the imagebag and indices. Finally, durationMS determines how long in milliseconds a scene will be rendered on the screen.
+CAMERAS, LIGHTS, and OBJECTS are the three basic elements that ThreeJS requires to render a scene. If you wish to render 2d images as well, for example putting a background to a 3D object, you can populate **IMAGES** with the path to the imagebag and indices. Finally, **durationMS** determines how long in milliseconds a scene will be rendered on the screen.
 
 Any parameter in the above example that is in [] means that it can be vectorized, meaning that within a scene, it can take different values. You can think of the length of the vector as the number of unique trials and the parameter value changes per trial. For example,
 ```javascript
@@ -142,7 +142,7 @@ Following is a list of parameters that can be animated. This list includes most 
 - object visibility
 - object morphTarget
 
-You can find the animation example scenefiles and the videos in mkTurkfiles/scenebags/objectome3d/demo folder.  
+You can find the animation example scenefiles and the videos in _mkTurkfiles/scenebags/objectome3d/demo_ folder.  
 
 ## Part 3. Objectome-style Images
 Using the scenefile logic, you can replicate objectome-style task by providing vectors of object rotation, position, size, and background. I have created several different types of scenefiles in the demo folder. The scenefile name convention is Date_typeoftask_set_numImages_object.js, and typeoftask contains letters that represent parameters that are changing in a scene. 
@@ -153,7 +153,7 @@ Using the scenefile logic, you can replicate objectome-style task by providing v
 - l: lighting
 - b: background 
 
-For example, 20200617_Var6vbsp_test_im100_camel.js is a scene containing 100 images of the specific camel mesh with different views, background, size, and position. 
+For example, _20200617_Var6vbsp_test_im100_camel.js_ is a scene containing 100 images of the specific camel mesh with different views, background, size, and position. 
 
 For this tutorial, I have created the following two-way tasks:
 
@@ -185,7 +185,12 @@ For this tutorial, I have created the following two-way tasks:
 <img src = "https://github.com/issalab/mkturk/blob/master/images/vbspl_elias.png" width = "100">
 
 ## Part 4. Saving out Images 
-If you wish to save out your stimuli, in your param file (e.g. Youno_param.txt), change the value of Agent to **SaveImages** and when you run the task, you will see a Save Images button. When you click this button, a folder with the name of your scenefile plus param file will be created in the same directory as the scenefile. Since mkTurk renders 3d object and 2d image on separate canvases, you will see two image files per trial (or per frame if you are saving out an animation). You can recreate the stimuli using your custom code or you can download the ImageOverlay code in the google drive.  
+If you wish to save out your stimuli, in your param file (e.g. Youno_param.txt), change the value of Agent to **SaveImages** and when you run the task, you will see a Save Images button. When you click this button, a folder with the name of your scenefile plus param file will be created in the same directory as the scenefile. 
+
+Since mkTurk renders 3d object and 2d image on separate canvases, you will see two image files per trial (or per frame if you are saving out an animation). You can recreate the stimuli using your custom code or you can download the _ImageOverlay_ code in the google drive.  
+
+You can find all of the objectome-style images mentioned in Part 3 more in _~/issalab/presentations/20200625_LabPracticum_mkturk3d_Jeon_Kell/_
+(https://drive.google.com/drive/folders/1kqLlHrrNBvXdcRL2AkrTpA6A-rgYS8x3?usp=sharing)
 
 ## References
 THREEJS (https://threejs.org/)
