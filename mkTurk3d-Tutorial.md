@@ -91,6 +91,7 @@ Any parameter in the above example that is in [ ] means that it can be vectorize
     "x": [0],
     "y": [0],
     "z": [0]
+    ...
    },
 ...
 ```
@@ -141,6 +142,44 @@ Following is a list of parameters that can be animated. This list includes most 
 - object opacity
 - object visibility
 - object morphTarget
+
+If you wish to morph between meshes by changing morphTarget parameter, you must include the target mesh information in the scenefile OBJECTS. 
+For example, 
+```javascript
+ "OBJECTS": {
+  "elias": {
+   "meshpath": "mkturkfiles/scenebags/objectome3d/face/eliasapplefacepotatoheadnormalhires.glb",
+   "objectdoc": "HeadEliasApplefacepotatohead",
+   "sizeInches": [1],
+   "positionInches": {
+    "x": [0],
+    "y": [0],
+    "z": [0]
+   },
+   "rotationDegrees": {
+    "x": [0],
+    "y": [0],
+    "z": [0]
+   },
+   "material": {
+    "type": "MeshPhysicalMaterial",
+    "color": "#7F7F7F",
+    "metalness": 0.25,
+    "roughness": 0.65,
+    "reflectivity": 0.5,
+    "opacity": [1],
+    "transparent": false
+   },
+   "visible": [1],
+   "morphTarget": []
+  }
+ },
+ "IMAGES": {
+  "imagebag": "",
+  "imageidx": []
+ },
+ "durationMS": []
+}
 
 You can find the animation example scenefiles and the videos in _mkTurkfiles/scenebags/objectome3d/demo_ folder.  
 
