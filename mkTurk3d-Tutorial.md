@@ -126,7 +126,7 @@ We have learned how to change the scene parameters "statically", but the true po
    },
 ...
 ```
-Now, there is only 1 unique trial in which the size of the mesh "elias" changes from 1, 3, 5, to 1. mkTurk will interpolate the values the user gives.
+Now, there is only 1 unique trial in which the size of the mesh "elias" changes from 1, 3, 5, and back to 1. mkTurk will interpolate between the values in the vector. Thus, a user must provide at least two values, the start and the end of an animation. 
 
 You can view the static images vs. animation below.
 
@@ -145,7 +145,7 @@ Following is a list of parameters that can be animated. This list includes most 
 You can find the animation example scenefiles and the videos in _mkTurkfiles/scenebags/objectome3d/demo_ folder.  
 
 ## Part 3. Objectome-style Images
-Using the scenefile logic, you can replicate objectome-style task by providing vectors of object rotation, position, size, and background. I have created several different types of scenefiles in the demo folder. The scenefile name convention is _Date_typeoftask_set_numImages_object.js_, and _typeoftask_ contains letters that represent parameters that are changing in a scene. 
+Using the scenefile logic, you can replicate objectome-style task by providing vectors of object rotation, position, size, and background. I have created several different types of scenefiles in the demo folder. The scenefile name convention is _Date_typeofTask_set_numImages_object.js_, and _typeofTask_ contains letters that represent parameters that are changing in a scene. 
 
 - v: object view (rotation)
 - p: object position
@@ -153,7 +153,7 @@ Using the scenefile logic, you can replicate objectome-style task by providing v
 - l: lighting
 - b: background 
 
-For example, _20200617_Var6vbsp_test_im100_camel.js_ is a scene containing 100 images of the specific camel mesh with different views, background, size, and position. 
+For example, _20200617_Var6vbsp_test_im100_camel.js_ is a scene created on 2020-06-17 and containing 100 images of the specific camel mesh with different views, background, size, and position. 
 
 For this tutorial, I have created the following two-way tasks:
 
