@@ -186,7 +186,7 @@ Here are some demos. I have noted the corresponding scenefiles to the movies sho
 
 ![](https://github.com/issalab/mkturk/blob/master/images/animation_objtransparency.gif)_(20200617_animation_transparency_elias.js)_
 
-![]()
+![](https://github.com/issalab/mkturk/blob/master/images/animation_morph.gif)_(20200617_animation_morph_elias.js)_
 
 You can also find the corresponding params files in the _mkTurkfiles/params/param_storage_ folder. You can change the Agent name and click _Make Active_ to inherit this param file to your own param file. 
 
