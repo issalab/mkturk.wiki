@@ -233,6 +233,9 @@ For this tutorial, I have created the following two-way tasks:
 ## Part 4. Saving out Images 
 If you wish to save out your stimuli, in your param file (e.g. Youno_param.txt), change the value of Agent to **SaveImages** and when you run the task, you will see a Save Images button. When you click this button, a folder with the name of your scenefile plus param file will be created in the same directory as the scenefile. 
 
-Since mkTurk renders 3d object and 2d image on separate canvases, you will see two image files per trial (or per frame if you are saving out an animation). (resolution of saved images )
+Since mkTurk renders 3d object and 2d image on separate canvases, you will see two image files per trial (or per frame if you are saving out an animation). The resolution of exported images is fixed as 96 dpi (using standard browser functions), so to get around the low resolution problem, mkTurk renders 3d stimuli on a bigger canvas (3.5x the regular canvas). But this also means that the resolution of the images might become different depending on the device, and the three.js might behave funky in a bigger screen. Currently, mkTurk runs well on pixel c environment so I would recommend saving images using this setting.
+
+To download the folder from the google cloud, it's best to use gsutil tools. Please refer to [this page](https://cloud.google.com/storage/docs/gsutil_install) to install gsutil. In terminal, or command line, type _gsutil -m cp -r folderPath destinationPath_ to.
+     
 You can recreate the stimuli using your custom code or you can download the _ImageOverlay_ code from the google drive _~/issalab/presentations/20200625_LabPracticum_mkturk3d_Jeon_Kell/_
 (https://drive.google.com/drive/folders/1kqLlHrrNBvXdcRL2AkrTpA6A-rgYS8x3?usp=sharing). You can find all of the objectome-style images mentioned in Part 3 and more in the google drive as well. 
