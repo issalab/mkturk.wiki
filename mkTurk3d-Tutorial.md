@@ -71,7 +71,7 @@ Please refer to _mkTurkfiles/scenebags/objectome3d/demo_ folder where you will f
  "IMAGES": {
   "imagebag": "",
   "imageidx": [],
-  "imagesz": []
+  "sizeInches": []
  },
  "durationMS": []
 }
