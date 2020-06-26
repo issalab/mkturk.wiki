@@ -77,11 +77,11 @@ Please refer to _mkTurkfiles/scenebags/objectome3d/demo_ folder where you will f
 }
 ```
 
-For mkTurk, we have selected a specific types of camera, light, and object material from an array of options ThreeJS provides. **CAMERAS** contains a default camera that is positioned at (x: 0,y: 0,z: 10) and looks at the origin (0,0,0). We picked a perspective camera to emulate human eyes. 
+For mkTurk, we have selected a specific types of camera, light, and object material from an array of options ThreeJS provides. **CAMERAS** contains a default camera that is positioned at (x: 0,y: 0,z: 10) and looks at the origin (0,0,0). We picked PerspectiveCamera to emulate human eyes. 
 
-**LIGHTS** contains a default directional light object in which you can parameterize its position, intensity, and color. DirectionalLight simulates daylight, as it behaves as if the light source is infinitely far away. 
+**LIGHTS** contains a default DirectionalLight object in which you can parameterize its position, intensity, and color. DirectionalLight simulates daylight, as it behaves as if the light source is infinitely far away. 
 
-**OBJECTS** contains 3D meshes that will be rendered in the scene. As a default, we chose MeshPhsyicalMaterial which provides physically-based rendering of the mesh surface texture in response to light. A user must upload the appropriate 3D file in gltf format (extension .gltf or .glb) to the google cloud scenebags folder and add the path to the scenefile. GLTF format is preferred to other types of 3D formats such as OBJ due to its compactness, which affects rendering speed. 
+**OBJECTS** contains 3D meshes that will be rendered in the scene. As a default, we chose MeshPhysicalMaterial which provides physically-based rendering of the mesh surface texture in response to light. A user must upload the appropriate 3D file in gltf format (extension .gltf or .glb) to the google cloud scenebags folder and add the path to the scenefile. GLTF format is preferred to other types of 3D formats such as OBJ due to its compactness, which affects rendering speed. 
 
 If you want to learn more about different types of cameras, lights, and mesh materials that ThreeJS offers, please refer to [ThreeJS documentation](https://threejs.org/docs/index.html#manual/en/introduction/Creating-a-scene). 
 
