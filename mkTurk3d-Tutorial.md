@@ -83,7 +83,7 @@ For mkTurk, we have selected a specific types of camera, light, and object mater
 
 **OBJECTS** contains 3D meshes that will be rendered in the scene. As a default, we chose MeshPhsyicalMaterial which provides physically-based rendering of the mesh surface texture in response to light. A user must upload the appropriate 3D file in gltf format (extension .gltf or .glb) to the google cloud scenebags folder and add the path to the scenefile. GLTF format is preferred to other types of 3D formats such as OBJ due to its compactness, which affects rendering speed. 
 
-If you want to learn more about different types of cameras, lights, and mesh materials that ThreeJS provides, please refer to [ThreeJS documentation](https://threejs.org/docs/index.html#manual/en/introduction/Creating-a-scene). 
+If you want to learn more about different types of cameras, lights, and mesh materials that ThreeJS offers, please refer to [ThreeJS documentation](https://threejs.org/docs/index.html#manual/en/introduction/Creating-a-scene). 
 
 CAMERAS, LIGHTS, and OBJECTS are the three basic elements that ThreeJS requires to render a scene. If you wish to render 2d images as well, for example putting a background to a 3D object, you can populate **IMAGES** with the path to the imagebag and indices. Finally, **durationMS** determines how long in milliseconds a scene will be rendered on the screen.
 
